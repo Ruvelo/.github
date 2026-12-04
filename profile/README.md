@@ -16,6 +16,10 @@ Every Ruvelo package installs in one command, works without a build step, and co
 | **[Laravel Translations](https://github.com/Ruvelo/laravel-translations)** | Manage your translations in the browser: missing keys, placeholder checks, and editing in context. No dependencies beyond Laravel. [Live demo](https://ruvelo.github.io/laravel-translations/) |
 | **[Laravel Feedback](https://github.com/Ruvelo/laravel-feedback)** | A feedback board, public roadmap and changelog: users vote, you ship, and voters hear about it. [Live demo](https://ruvelo.github.io/laravel-feedback/) |
 | **[Laravel Device](https://github.com/Ruvelo/laravel-device)** | Device, browser, system and bot detection, AI crawlers included. The maintained successor to jenssegers/agent. [Live demo](https://ruvelo.github.io/laravel-device/) |
+| **[Laravel Consent](https://github.com/Ruvelo/laravel-consent)** | A simple cookie banner that drives Google Consent Mode v2: accept, reject or choose, in two Blade tags. |
+| **[Laravel Unsubscribe](https://github.com/Ruvelo/laravel-unsubscribe)** | One-click unsubscribe (RFC 8058) and an email preferences page, as Gmail and Yahoo require of bulk senders. |
+| **[Laravel Status Page](https://github.com/Ruvelo/laravel-status-page)** | A public status page: components, incidents with updates, planned maintenance, 90 days of history and feeds. |
+| **[Laravel Social Cards](https://github.com/Ruvelo/laravel-social-cards)** | Share images for your pages: Open Graph and X card tags plus a 1200×630 PNG drawn in PHP. No headless browser. |
 | **[Laravel Security Alerts](https://github.com/Ruvelo/laravel-security-alerts)** | Alerts the day a package your app runs becomes vulnerable, exploited flaws first. [Live demo](https://ruvelo.github.io/laravel-security-alerts/) |
 | **[Filament Security Alerts](https://github.com/Ruvelo/filament-security-alerts)** | Laravel Security Alerts in your Filament panel, with a dashboard widget. [Live demo](https://ruvelo.github.io/filament-security-alerts/) |
 | **[Ruvelo Feedback](https://github.com/Ruvelo/wp-feedback)** for WordPress | A feedback board, public roadmap and changelog. No upsells. [Try it in Playground](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/Ruvelo/wp-feedback/main/blueprint.json) |
@@ -23,6 +27,7 @@ Every Ruvelo package installs in one command, works without a build step, and co
 | **[Ruvelo Comment Subscriptions](https://github.com/Ruvelo/wp-comment-subscriptions)** for WordPress | Readers follow comments by email, with double opt-in and one-click unsubscribe. [Try it in Playground](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/Ruvelo/wp-comment-subscriptions/main/blueprint.json) |
 | **[Ruvelo Editorial](https://github.com/Ruvelo/wp-editorial)** for WordPress | Statuses, reviewers, due dates and notes for your editorial team. [Try it in Playground](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/Ruvelo/wp-editorial/main/blueprint.json) |
 | **[Ruvelo Help Center](https://github.com/Ruvelo/wp-help-center)** for WordPress | An AI-ready help centre: docs, instant search, Markdown and llms.txt for AI agents. [Try it in Playground](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/Ruvelo/wp-help-center/main/blueprint.json) |
+| **[Ruvelo Security Alerts](https://github.com/Ruvelo/wp-security-alerts)** for WordPress | Know the day WordPress, a plugin or a theme becomes vulnerable, exploited flaws first, from Wordfence Intelligence. [Download](https://github.com/Ruvelo/wp-security-alerts/releases/latest/download/ruvelo-security-alerts.zip) |
 
 ### Contributing
 
