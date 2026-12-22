@@ -1,0 +1,73 @@
+{
+    "_doc": "Runtime dependencies (composer.json \"require\") each Ruvelo package may have. Anything not listed fails the weekly check in .github/workflows/dependencies.yml. Add a package here only with its reason.",
+    "everywhere": {
+        "php": "The language.",
+        "ext-*": "PHP extensions.",
+        "ruvelo/*": "Our own packages: one integrates with another.",
+        "illuminate/*": "Laravel, for Laravel packages.",
+        "laravel/framework": "Laravel, for Laravel packages."
+    },
+    "packages": {
+        "laravel-wiki": {
+            "league/commonmark": "Markdown. Laravel itself requires it."
+        },
+        "laravel-help-center": {
+            "league/commonmark": "Markdown. Laravel itself requires it."
+        },
+        "laravel-comments": {
+            "league/commonmark": "Markdown. Laravel itself requires it."
+        },
+        "laravel-feedback": {
+            "league/commonmark": "Markdown. Laravel itself requires it."
+        },
+        "laravel-device": {
+            "mobiledetect/mobiledetectlib": "The device database the detection is built on."
+        },
+        "laravel-qrcode": {
+            "bacon/bacon-qr-code": "The QR encoder; the package is its Laravel API."
+        },
+        "laravel-dump-server": {
+            "symfony/var-dumper": "The dump server itself. Laravel already requires it."
+        },
+        "laravel-security-alerts": {
+            "guzzlehttp/guzzle": "HTTP to the advisory feeds. Laravel's HTTP client already requires it."
+        },
+        "filament-wiki": {
+            "filament/filament": "The platform."
+        },
+        "filament-security-alerts": {
+            "filament/filament": "The platform."
+        },
+        "statamic-security-alerts": {
+            "statamic/cms": "The platform."
+        },
+        "craft-security-alerts": {
+            "craftcms/cms": "The platform.",
+            "guzzlehttp/psr7": "PSR-7 messages for the shared core; Craft already requires it."
+        },
+        "magento2-security-alerts": {
+            "magento/*": "The platform.",
+            "guzzlehttp/psr7": "PSR-7 messages for the shared core; Magento already requires it."
+        },
+        "shopware-security-alerts": {
+            "shopware/core": "The platform.",
+            "guzzlehttp/guzzle": "Shopware already requires it.",
+            "guzzlehttp/psr7": "Shopware already requires it."
+        },
+        "symfony-security-alerts": {
+            "symfony/*": "The platform.",
+            "nyholm/psr7": "A small PSR-7 implementation for the shared core."
+        },
+        "prestashop-security-alerts": {
+            "nyholm/psr7": "A small PSR-7 implementation for the shared core."
+        },
+        "security-advisories": {
+            "composer/semver": "Version constraints, as Composer reads them.",
+            "php-http/discovery": "Uses the app's own HTTP client instead of bringing one.",
+            "psr/*": "Interfaces only."
+        },
+        "wp-*": {
+            "composer/installers": "Installs the plugin into wp-content/plugins with Composer."
+        }
+    }
+}

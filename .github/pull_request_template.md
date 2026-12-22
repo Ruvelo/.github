@@ -12,3 +12,4 @@
 - [ ] `composer check` passes
 - [ ] `CHANGELOG.md` updated under *Unreleased*
 - [ ] Docs updated, if behaviour or config changed
+- [ ] No new runtime dependency, or it's in [`standard/dependencies.json`](https://github.com/Ruvelo/.github/blob/main/standard/dependencies.json) with its reason

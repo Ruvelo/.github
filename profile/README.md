@@ -4,6 +4,8 @@
 
 Every Ruvelo package installs in one command, works without a build step, and comes with typed APIs and real docs, most with a live demo. Clean enough for your users, solid enough for your codebase.
 
+Lightweight by rule: most packages need nothing beyond their framework, every one is tested on the current PHP and Laravel every week, and moving from an abandoned package is one `composer require`. Read [the Ruvelo standard](https://github.com/Ruvelo/.github/blob/main/STANDARD.md).
+
 **[Laravel](#laravel)** · **[Filament](#filament)** · **[WordPress](#wordpress)** · **[Security alerts](#security-alerts)** · [All extensions on ruvelo.github.io](https://ruvelo.github.io/)
 
 ### Laravel
@@ -65,7 +67,7 @@ The WordPress one is [Ruvelo Security Alerts](https://github.com/Ruvelo/wp-secur
 
 ### Contributing
 
-Issues and pull requests are welcome on every repo. Each has a `CONTRIBUTING.md`, and `composer check` runs exactly what CI runs. Please read the [code of conduct](https://github.com/Ruvelo/.github/blob/main/CODE_OF_CONDUCT.md).
+Issues and pull requests are welcome on every repo, and we reply within three working days. Start with a [good first issue](https://github.com/search?q=org%3ARuvelo+label%3A%22good+first+issue%22+state%3Aopen&type=issues): each one points to the files to change. Every repo has a `CONTRIBUTING.md`, and `composer check` runs exactly what CI runs. Please read the [code of conduct](https://github.com/Ruvelo/.github/blob/main/CODE_OF_CONDUCT.md).
 
 ---
 
