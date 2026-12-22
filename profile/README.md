@@ -23,6 +23,11 @@ Drop-in features for your Laravel app. They use your database and your users, wi
 | **[Laravel Unsubscribe](https://github.com/Ruvelo/laravel-unsubscribe)** | One-click unsubscribe (RFC 8058) and an email preferences page, as Gmail and Yahoo require of bulk senders. |
 | **[Laravel Status Page](https://github.com/Ruvelo/laravel-status-page)** | A public status page: components, incidents with updates, planned maintenance, 90 days of history and feeds. |
 | **[Laravel Social Cards](https://github.com/Ruvelo/laravel-social-cards)** | Share images for your pages: Open Graph and X card tags plus a 1200×630 PNG drawn in PHP. No headless browser. |
+| **[Laravel Sessions](https://github.com/Ruvelo/laravel-sessions)** | See where you're signed in, sign out any device, and get an email when a new one signs in. On any session driver. |
+| **[Laravel QR Code](https://github.com/Ruvelo/laravel-qrcode)** | QR codes in one line, PNG without Imagick, on bacon-qr-code 3. The successor to simplesoftwareio/simple-qrcode. |
+| **[Laravel Query Cache](https://github.com/Ruvelo/laravel-query-cache)** | Cache Eloquent query results, flushed when models change. The successor to rennokki/laravel-eloquent-query-cache, for Laravel 13. |
+| **[Laravel Pivot Events](https://github.com/Ruvelo/laravel-pivot-events)** | Events for attach(), detach(), sync() and updateExistingPivot(). The successor to fico7489/laravel-pivot, for Laravel 13. |
+| **[Laravel Dump Server](https://github.com/Ruvelo/laravel-dump-server)** | dump() in a terminal instead of the page. The successor to beyondcode/laravel-dump-server, for Laravel 13. |
 
 ### Filament
 
