@@ -4,7 +4,7 @@ Ruvelo packages should be the ones you'd want to read before installing: small, 
 
 ## Lightweight
 
-- **Nothing beyond the platform.** A package needs PHP and its framework (Laravel, Symfony, WordPress, Magento…), and nothing else, unless its README says why. Today 9 of the 17 Laravel packages need nothing beyond Laravel, and the rest add one library Laravel already ships or one that does the core job (a QR encoder, a device database).
+- **Nothing beyond the platform.** A package needs PHP and its framework (Laravel, Symfony, WordPress, Magento…), and nothing else, unless its README says why. Today 9 of the 18 Laravel packages need nothing beyond Laravel, and the rest add one library Laravel already ships or one that does the core job (a QR encoder, a device database, an image library).
 - **No build step.** No npm, no compiled assets to publish: views and styles ship ready to use.
 - **Nothing to configure first.** Install, and it works. A config file is there to change defaults, not to get started.
 - **Nothing runs that wasn't asked for.** No work at boot that a request doesn't need, no queries on pages that don't use the package, lazy aliases for old class names.
