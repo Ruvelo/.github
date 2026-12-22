@@ -29,6 +29,7 @@ Drop-in features for your Laravel app. They use your database and your users, wi
 | **[Laravel Pivot Events](https://github.com/Ruvelo/laravel-pivot-events)** | Events for attach(), detach(), sync() and updateExistingPivot(). The successor to fico7489/laravel-pivot, for Laravel 13. |
 | **[Laravel Dump Server](https://github.com/Ruvelo/laravel-dump-server)** | dump() in a terminal instead of the page. The successor to beyondcode/laravel-dump-server, for Laravel 13. |
 | **[Laravel Image Cache](https://github.com/Ruvelo/laravel-imagecache)** | Thumbnails on the fly from a URL, made once and cached. The successor to intervention/imagecache, for Laravel 12 and 13 on Intervention Image 2 or 3. |
+| **[Laravel Model](https://github.com/Ruvelo/laravel-model)** | Eloquent-style models with no database, for data from APIs and forms. The successor to jenssegers/model, for Laravel 12 and 13. |
 
 ### Filament
 
