@@ -1,0 +1,26 @@
+name: dependencies
+
+# Every Ruvelo package requires only what standard/dependencies.json allows.
+on:
+  schedule:
+    - cron: '0 7 * * 1'
+  push:
+    branches: [main]
+    paths: [standard/**, .github/workflows/dependencies.yml]
+  pull_request:
+    paths: [standard/**, .github/workflows/dependencies.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Runtime dependencies
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check every package
+        run: python3 standard/check_dependencies.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
