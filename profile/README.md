@@ -84,7 +84,7 @@ Small libraries, each carrying on a popular package that stopped being updated: 
 |---|---|
 | **[Laravel Device](https://github.com/Ruvelo/laravel-device)** | Device, browser, system and bot detection, AI crawlers included. The maintained successor to jenssegers/agent. [Live demo](https://ruvelo.github.io/laravel-device/) |
 | **[Laravel Model](https://github.com/Ruvelo/laravel-model)** | Eloquent-style models with no database, for data from APIs and forms. The successor to jenssegers/model, for Laravel 12 and 13. |
-| **[Laravel Image Cache](https://github.com/Ruvelo/laravel-imagecache)** | Thumbnails on the fly from a URL, made once and cached. The successor to intervention/imagecache, for Laravel 12 and 13 on Intervention Image 2 or 3. |
+| **[Laravel Image Cache](https://github.com/Ruvelo/laravel-imagecache)** | Thumbnails on the fly from a URL, made once and cached. The successor to intervention/imagecache, for Laravel 12 and 13 on Intervention Image 2, 3 or 4. |
 | **[Laravel Query Cache](https://github.com/Ruvelo/laravel-query-cache)** | Cache Eloquent query results, flushed when models change. The successor to rennokki/laravel-eloquent-query-cache, for Laravel 13. |
 | **[Laravel QR Code](https://github.com/Ruvelo/laravel-qrcode)** | QR codes in one line, PNG without Imagick, on bacon-qr-code 3. The successor to simplesoftwareio/simple-qrcode. |
 | **[Laravel Pivot Events](https://github.com/Ruvelo/laravel-pivot-events)** | Events for attach(), detach(), sync() and updateExistingPivot(). The successor to fico7489/laravel-pivot, for Laravel 13. |
