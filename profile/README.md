@@ -89,6 +89,7 @@ Small libraries, each carrying on a popular package that stopped being updated: 
 | **[Laravel QR Code](https://github.com/Ruvelo/laravel-qrcode)** | QR codes in one line, PNG without Imagick, on bacon-qr-code 3. The successor to simplesoftwareio/simple-qrcode. |
 | **[Laravel Pivot Events](https://github.com/Ruvelo/laravel-pivot-events)** | Events for attach(), detach(), sync() and updateExistingPivot(). The successor to fico7489/laravel-pivot, for Laravel 13. |
 | **[Laravel Dump Server](https://github.com/Ruvelo/laravel-dump-server)** | dump() in a terminal instead of the page. The successor to beyondcode/laravel-dump-server, for Laravel 13. |
+| **[Laravel Generators](https://github.com/Ruvelo/laravel-generators)** | make:migration:schema and make:migration:pivot, with the columns in the command. The successor to laracasts/generators, for Laravel 12 and 13. |
 
 ### Contributing
 
