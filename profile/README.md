@@ -66,6 +66,7 @@ Drop-in features for your Laravel app. They use your database and your users, wi
 | **[Laravel Unsubscribe](https://github.com/Ruvelo/laravel-unsubscribe)** | One-click unsubscribe (RFC 8058) and an email preferences page, as Gmail and Yahoo require of bulk senders. |
 | **[Laravel Status Page](https://github.com/Ruvelo/laravel-status-page)** | A public status page: components, incidents with updates, planned maintenance, 90 days of history and feeds. |
 | **[Laravel Social Cards](https://github.com/Ruvelo/laravel-social-cards)** | Share images for your pages: Open Graph and X card tags plus a 1200×630 PNG drawn in PHP. No headless browser. |
+| **[Laravel Errors](https://github.com/Ruvelo/laravel-errors)** | Error tracking inside your app: errors grouped by where they come from in your code, with traces, trends and alerts when one is new or comes back. No external service. |
 
 ### Filament
 
